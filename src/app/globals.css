@@ -1,0 +1,109 @@
+@import "@astryxdesign/core/astryx.css";
+@import "@astryxdesign/theme-neutral/theme.css";
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-charcoal: var(--charcoal);
+  --color-purple-accent: var(--purple-accent);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+}
+
+/* ACI CareerEDGE Master Design Tokens + Meta Astryx Dark Theme Overrides */
+:root,
+[data-astryx-theme="neutral"] {
+  --background: #0b1f2a;
+  --foreground: #ffffff;
+  --card: #0d2635;
+  --card-foreground: #ffffff;
+  --popover: #0d2635;
+  --popover-foreground: #ffffff;
+  --primary: #58a6ff;
+  --primary-foreground: #071822;
+  --secondary: #133143;
+  --secondary-foreground: #e5edf2;
+  --muted: #102a3a;
+  --muted-foreground: #b8c4cc;
+  --accent: #16384d;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #254457;
+  --input: #254457;
+  --ring: #58a6ff;
+  --charcoal: #202020;
+  --purple-accent: #b44bd6;
+
+  /* Map Meta Astryx semantic tokens to ACI CareerEDGE dark-navy identity */
+  --color-background-body: #0b1f2a;
+  --color-background-card: #0d2635;
+  --color-background-surface: #112e3f;
+  --color-background-popover: #0d2635;
+  --color-background-muted: #102a3a;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b8c4cc;
+  --color-text-accent: #58a6ff;
+  --color-accent: #58a6ff;
+  --color-on-accent: #071822;
+  --color-info: #58a6ff;
+  --color-text-info: #79b8ff;
+  --color-text-purple: #d896ec;
+  --color-background-purple: rgba(180, 75, 214, 0.16);
+  --color-border-purple: rgba(180, 75, 214, 0.45);
+  --color-border: #254457;
+  --color-border-emphasized: #335b73;
+  --color-border-control: #254457;
+  --font-family-body: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-family-heading: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #0b1f2a;
+    color: #ffffff;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.aci-hairline-top {
+  background: linear-gradient(90deg, #58a6ff 0%, #58a6ff 74%, #b44bd6 100%);
+}
+
+.aci-atmosphere {
+  background:
+    radial-gradient(640px 420px at 14% 18%, rgba(88, 166, 255, 0.1), transparent 70%),
+    radial-gradient(520px 360px at 88% 82%, rgba(180, 75, 214, 0.07), transparent 70%);
+}
